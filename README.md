@@ -15,12 +15,19 @@ OpenOBW采用的是一种被VEI、VPG等公司广泛采用的成熟技术，国�
 
 结构：
 OBW工况比较差，肯定需要一个比较牢固的结构，最稳妥的方法就是搞个盒子整个给封起来。外壳可以用3D打印，真正应用场景不要用PLA材料，用不了多久。建议用PETG-CF，用ASA-CF就更好了。设计图如下：
-<img width="645" height="375" alt="{39FE1DF0-5701-40F0-ACDB-7CB80E0ABE0B}" src="https://github.com/user-attachments/assets/607d7903-f818-48a6-aa21-14c513db2903" />
+<img width="623" height="362" alt="{25820806-233E-4966-9CF9-F639F464AECD}" src="https://github.com/user-attachments/assets/9bea019b-4d28-4019-9625-46d2cd9985fa" />
 
 制作好的传感器图片如下，作为对比，蓝色的为现在最新一代装载车桥上的承重传感器GX-6，体积更小一些，但精度和智能化程度要高很多。
 <img width="711" height="644" alt="{DD606A72-67E4-41C1-BE0B-99BC01A43F45}" src="https://github.com/user-attachments/assets/56ec7046-fdab-44e5-bc05-3d468090399f" />
 
 3D设计的STL文件在case目录下，直接拿去打印就行。安装的时候电路板塞进去压到底，灌点硅酮密封胶，电缆套个过孔胶套塞缺口，用胶粘上盖子即可。
 
+关于主机：OpenOBW只是一个传感器，需要将几个传感器的数据送入主机进行显示。数据处理也不复杂，可以买一块带个小显示屏和RS485的STM32板来DIY，通过RS485对六个传感器进行轮询就可以了。
+如果实在主机都懒得搞，可以用我做好的NewT1000显示屏，如下图所示：
+<img width="900" height="626" alt="efa38248a839579729c9b6b2b6f4008" src="https://github.com/user-attachments/assets/d36f3e80-2299-431b-b471-f24a61c37702" />
+<img width="722" height="547" alt="{C126052B-0C5C-425F-BCCD-454A59AF1F7C}" src="https://github.com/user-attachments/assets/815b648f-f0a2-4743-a9e8-d1603b4c7812" />
+外壳是3D打印的，便宜的东西就不要挑剔太多了，咸鱼挂得有连接。OpenOBW和NewT-1000屏的连接方式以及传感器安装方式如下图所示：
+<img width="1367" height="637" alt="{5BF29A3E-4E28-4D5D-B272-8ABAB6A6565C}" src="https://github.com/user-attachments/assets/8f41bd86-b682-4528-a61e-c53a5f9f17cb" />
+<img width="1342" height="434" alt="{66F9E368-04DE-4F53-A50E-F6863E3BE80B}" src="https://github.com/user-attachments/assets/4b5408ea-e068-459a-87ae-0c3adb15cafa" />
 
 
